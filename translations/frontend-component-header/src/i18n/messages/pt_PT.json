@@ -36,5 +36,7 @@
   "header.label.search.nav": "Pesquisar conteúdo",
   "header.menu.discover.label": "Explorar",
   "header.menu.mycourses.label": "Os meus recursos",
-  "header.user.theme": "Alternar tema"
+  "header.user.theme": "Alternar tema",
+  "learnerVariantDashboard.menu.dashboard.label": "Painel principal",
+  "learnerVariantDashboard.menu.signOut.label": "Sair"
 }
