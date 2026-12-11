@@ -599,5 +599,7 @@
   "responsive.close.notification": "Voltar ao recurso",
   "responsive.close.sidebar": "Voltar ao recurso",
   "sidebar.open.button": "Mostrar painel lateral",
-  "tray.close.button": "Fechar painel"
+  "tray.close.button": "Fechar painel",
+   "learnerVariantDashboard.menu.dashboard.label": "Painel principal",
+  "learnerVariantDashboard.menu.signOut.label": "Sair"
 }
