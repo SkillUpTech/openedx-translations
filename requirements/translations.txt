@@ -8,13 +8,13 @@ asgiref==3.8.1
     # via django
 asttokens==2.4.1
     # via transifex-python
-certifi==2024.8.30
+certifi==2026.11.20
     # via requests
 charset-normalizer==3.3.2
     # via requests
 click==8.1.7
     # via transifex-python
-django==4.2.16
+django==4.2.30
     # via
     #   -c https://raw.githubusercontent.com/edx/edx-lint/master/edx_lint/files/common_constraints.txt
     #   edx-i18n-tools
