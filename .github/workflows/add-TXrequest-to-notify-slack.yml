@@ -15,10 +15,15 @@ on:
   issues:
     types: [opened]
 
+permissions:
+  contents: read
+
 jobs:
   # First parse issue title and add label, if it doesn't have it already bc only
   # repo members can add the label, even tho it's defined in the template >:( 
   add_label:
+    permissions:
+      issues: write
     runs-on: ubuntu-latest
     # This is defined on all 2 jobs - so need to change x2 if changing this.
     if: ${{ contains(github.event.issue.title, '[TX Request]') && !contains(github.event.issue.labels.*.name, 'translations-request') }}

@@ -10,6 +10,9 @@ on:
   issues:
     types: [opened]
 
+permissions:
+  issues: write  # the called workflow adds the DEPR label with the default token
+
 jobs:
   routeissue:
     uses: openedx/.github/.github/workflows/add-depr-ticket-to-depr-board.yml@master
