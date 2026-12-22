@@ -12,6 +12,9 @@ on:
   schedule:  # Also run monthly just in case there's a stall slug/name update
     - cron: '0 0 1 * *'
 
+permissions:
+  contents: read
+
 jobs:
   resource-names:
     runs-on: ubuntu-latest

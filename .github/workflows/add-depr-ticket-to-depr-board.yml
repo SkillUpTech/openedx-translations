@@ -10,6 +10,9 @@ on:
   issues:
     types: [opened]
 
+permissions:
+  contents: read
+
 jobs:
   routeissue:
     uses: openedx/.github/.github/workflows/add-depr-ticket-to-depr-board.yml@master
