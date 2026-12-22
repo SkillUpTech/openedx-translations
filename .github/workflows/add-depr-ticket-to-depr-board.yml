@@ -11,7 +11,7 @@ on:
     types: [opened]
 
 permissions:
-  contents: read
+  issues: write  # the called workflow adds the DEPR label with the default token
 
 jobs:
   routeissue:
