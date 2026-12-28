@@ -158,3 +158,12 @@ msgstr "Guardar"
 
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgid "Check"
+msgstr "Verificar"
+
+msgid "Show solution"
+msgstr "Mostrar solução"
+
+msgid "Retry"
+msgstr "Tentar novamente"
